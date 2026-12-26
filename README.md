@@ -35,9 +35,8 @@ The ESP32 is the central controller and connects to two drivers. It drives the t
 | ESP32 firmware (compiles, flashes, connects to WiFi and the micro-ROS agent) | Working |
 | Mobile base teleop with joystick buttons (mobile mode) | Working |
 | USB joystick reader and ROS 2 publishing node | Working |
-| Arm servo output through the PCA9685 | In progress (hardware bring-up) |
-| Joystick-to-arm control | In progress |
-| Cartesian inverse kinematics | Not integrated |
+| Arm servo output through the PCA9685 | Working |
+| Joystick-to-arm control | working |
 
 ## Overview
 
