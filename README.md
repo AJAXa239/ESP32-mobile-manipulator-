@@ -9,16 +9,21 @@ Developed a Python ROS 2 teleoperation node that reads an Arduino joystick shiel
 </p>
 
 ## Demo 1
+Diagnosed and fixed micro-ROS connectivity failures, including a DDS domain and discovery-port mismatch in the agent, an RMW mismatch between the agent and host, and ESP32 WiFi power-saving delaying packets, which restored reliable command delivery.
 <p align="left">
   <img src="YouCut_20261226_093354015.gif" width="600" alt="Wojtek robot"/>
 </p>
 
 ## FreeCAD Design
+The mobile base was designed from scratch in FreeCAD to serve as the platform for the manipulator arm. It is a differential-drive chassis that carries the drive motors, 
+the electronics and the 3-DOF arm. Modelling it in CAD made it possible to plan the layout around the actual components, 
+with a low centre of gravity so the base stays stable when the arm extends.
 <p align="left">
   <img src="IMG-20261212-WA0000.jpg" width="600" alt="Wojtek robot"/>
 </p>
 
 ## Internal Connection
+The ESP32 is the central controller and connects to two drivers. It drives the two DC motors through an L298N motor driver, using GPIO 14, 27 and 26 for the left motor and GPIO 32, 25 and 33 for the right, with PWM on the enable pins for speed control. The four arm servos are driven through a PCA9685 PWM servo driver over I2C (SDA on GPIO 21, SCL on GPIO 22), with the waist, shoulder, elbow and gripper on channels 9, 11, 12 and 15. The motors and servos run from their own external supplies instead of the ESP32, and all grounds are shared so the control signals work reliably.
 <p align="left">
   <img src="20261125_202455.jpg" lenght="300" width="600" alt="Wojtek robot"/>
 </p>
