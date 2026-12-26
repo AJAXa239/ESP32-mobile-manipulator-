@@ -4,7 +4,7 @@ A wireless mobile manipulator: an ESP32-driven differential-drive base with a 3-
 
 ## Mobile manipulator
 <p align="center">
-  <img src="converted.gif" width="600" alt="Wojtek robot"/>
+  <img src="YouCut_20261226_093354015.gif" width="600" alt="Wojtek robot"/>
 </p>
 
 ## FreeCAD Design
