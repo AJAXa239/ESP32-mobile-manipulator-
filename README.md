@@ -11,7 +11,7 @@ Developed a Python ROS 2 teleoperation node that reads an Arduino joystick shiel
 ## Demo 1
 Diagnosed and fixed micro-ROS connectivity failures, including a DDS domain and discovery-port mismatch in the agent, an RMW mismatch between the agent and host, and ESP32 WiFi power-saving delaying packets, which restored reliable command delivery.
 <p align="left">
-  <img src="YouCut_20261226_093354015.gif" width="600" alt="Wojtek robot"/>
+  <img src="63ae1add-f360-495a-8e3a-26dbac2dcfb7.gif" width="600" alt="Wojtek robot"/>
 </p>
 
 ## FreeCAD Design
