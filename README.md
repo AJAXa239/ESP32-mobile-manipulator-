@@ -1,7 +1,7 @@
 # Wojtek
 
 A mobile base and 3-DOF arm controlled by an ESP32 over WiFi using micro-ROS,
-with joystick teleoperation from a ROS 2 Jazzy laptop.
+with joystick teleoperation.
 
 ## Architecture
 
