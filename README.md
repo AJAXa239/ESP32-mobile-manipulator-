@@ -3,7 +3,7 @@
 A wireless mobile manipulator: an ESP32-driven differential-drive base with a 3-DOF arm and gripper, controlled over WiFi through micro-ROS and ROS 2 Jazzy, with a physical joystick for teleoperation.
 
 <p align="center">
-  <img src="docs/images/wojtek.jpg" width="500" alt="Wojtek robot"/>
+  <img src="20261208_102944.jpg" width="500" alt="Wojtek robot"/>
 </p>
 
 <!-- Add a demo GIF once the arm moves: docs/gifs/wojtek_demo.gif -->
