@@ -66,12 +66,6 @@ ESP32 (micro-ROS client)
         |
         +--> PCA9685 --> waist, shoulder, elbow, gripper servos
 ```
-
-## Demo2
-<p align="left">
-  <img src="converted.gif" width="600" alt="Wojtek robot"/>
-</p>
-
 ### Controller board
 - ESP32 Dev Module (Arduino IDE, ESP32 Arduino core 3.x)
 
