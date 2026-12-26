@@ -1,11 +1,11 @@
-# Wojtek
+### Wojtek
 
 A wireless mobile manipulator: an ESP32-driven differential-drive base with a 3-DOF arm and gripper, controlled over WiFi through micro-ROS and ROS 2 Jazzy, with a physical joystick for teleoperation.
 
-| Mobile manipulator |
-|:---:|
-|![Camera demo](converted.gif) |
-
+## Mobile manipulator
+<p align="center">
+  <img src="converted.gif" width="600" alt="Wojtek robot"/>
+</p>
 
 ## FreeCAD Design
 <p align="center">
