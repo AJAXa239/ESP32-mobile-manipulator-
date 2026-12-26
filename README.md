@@ -2,9 +2,9 @@
 
 A wireless mobile manipulator: an ESP32-driven differential-drive base with a 3-DOF arm and gripper, controlled over WiFi through micro-ROS and ROS 2 Jazzy, with a physical joystick for teleoperation.
 
-| Mobile manipulator | Camera Feed 1 |
-|:---:|:---:|
-| ![RViz demo](YouCut_20261226_093354015.gif) |![Camera demo](converted.gif) |
+| Mobile manipulator |
+|:---:|
+|![Camera demo](converted.gif) |
 
 
 ## FreeCAD Design
