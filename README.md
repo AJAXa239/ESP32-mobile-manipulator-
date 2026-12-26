@@ -4,6 +4,11 @@ A wireless mobile manipulator: an ESP32-driven differential-drive base with a 3-
 
 ## Mobile manipulator
 <p align="left">
+  <img src="20261208_102944.jpg" width="600" alt="Wojtek robot"/>
+</p>
+
+## Demo 1
+<p align="left">
   <img src="YouCut_20261226_093354015.gif" width="600" alt="Wojtek robot"/>
 </p>
 
@@ -16,7 +21,6 @@ A wireless mobile manipulator: an ESP32-driven differential-drive base with a 3-
 <p align="left">
   <img src="20261125_202455.jpg" width="600" alt="Wojtek robot"/>
 </p>
-
 
 ## Status
 
@@ -57,7 +61,10 @@ ESP32 (micro-ROS client)
         +--> PCA9685 --> waist, shoulder, elbow, gripper servos
 ```
 
-## Hardware
+## Internal Connection
+<p align="left">
+  <img src="converted.gif" width="600" alt="Wojtek robot"/>
+</p>
 
 ### Controller board
 - ESP32 Dev Module (Arduino IDE, ESP32 Arduino core 3.x)
