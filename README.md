@@ -3,6 +3,7 @@
 A wireless mobile manipulator: an ESP32-driven differential-drive base with a 3-DOF arm and gripper, controlled over WiFi through micro-ROS and ROS 2 Jazzy, with a physical joystick for teleoperation.
 
 ## Mobile manipulator
+Developed a Python ROS 2 teleoperation node that reads an Arduino joystick shield over USB serial at 20 Hz, with centre calibration, deadzone filtering, input validation, arm/mobile mode switching, and automatic stops on stale input (0.5 s) or a lost command stream (2 s).
 <p align="left">
   <img src="20261208_102944.jpg" width="600" alt="Wojtek robot"/>
 </p>
