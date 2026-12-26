@@ -61,7 +61,7 @@ ESP32 (micro-ROS client)
         +--> PCA9685 --> waist, shoulder, elbow, gripper servos
 ```
 
-## Internal Connection
+## Demo2
 <p align="left">
   <img src="converted.gif" width="600" alt="Wojtek robot"/>
 </p>
