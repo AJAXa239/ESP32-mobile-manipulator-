@@ -1,0 +1,10 @@
+micro_ros_setup/
+uros/
+__pycache__/
+*.pyc
+ESP32_code/secrets.h
+build/
+install/
+log/
+*.backup
+*.before_*

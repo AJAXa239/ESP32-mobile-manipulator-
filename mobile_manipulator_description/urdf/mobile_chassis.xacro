@@ -1,0 +1,230 @@
+
+<robot name="mobile_chassis"
+       xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- ====================================== -->
+  <!-- ROS ROOT FRAME                         -->
+  <!-- ====================================== -->
+
+  <link name="base_link"/>
+
+  <!-- Rotate physical front (+Y) to ROS forward (+X) -->
+  <link name="chassis_link"/>
+
+  <joint name="base_link_to_chassis" type="fixed">
+    <parent link="base_link"/>
+    <child link="chassis_link"/>
+    <origin xyz="0 0 0" rpy="0 0 -1.5707963"/>
+  </joint>
+
+
+  <!-- ====================================== -->
+  <!-- BASE PLATFORM: BLACK, RAISED 46 mm     -->
+  <!-- ====================================== -->
+
+  <link name="chassis_base_mesh">
+
+    <visual>
+      <origin xyz="0 0 0.046" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://mobile_manipulator_description/meshes/Base.stl"
+              scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="black_base">
+        <color rgba="0.05 0.05 0.05 1.0"/>
+      </material>
+    </visual>
+
+    <collision>
+      <origin xyz="0 0 0.046" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://mobile_manipulator_description/meshes/Base.stl"
+              scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+
+  </link>
+
+  <joint name="chassis_mesh_joint" type="fixed">
+    <parent link="chassis_link"/>
+    <child link="chassis_base_mesh"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+
+  <!-- ====================================== -->
+  <!-- BODY: GREY                             -->
+  <!-- ====================================== -->
+
+  <link name="body_link">
+
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://mobile_manipulator_description/meshes/Body.stl"
+              scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="grey_body">
+        <color rgba="0.55 0.55 0.55 1.0"/>
+      </material>
+    </visual>
+
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://mobile_manipulator_description/meshes/Body.stl"
+              scale="0.001 0.001 0.001"/>
+      </geometry>
+    </collision>
+
+  </link>
+
+  <!-- Body fixed to chassis -->
+  <joint name="base_to_body" type="fixed">
+    <parent link="chassis_link"/>
+    <child link="body_link"/>
+    <origin xyz="0 0 0.004" rpy="0 0 0"/>
+  </joint>
+
+
+  <!-- ====================================== -->
+  <!-- LEFT FRONT WHEEL                       -->
+  <!-- ====================================== -->
+
+  <link name="left_front_wheel">
+
+    <visual>
+      <origin xyz="-0.010 0 0" rpy="0 1.5707963 0"/>
+      <geometry>
+        <cylinder radius="0.054" length="0.020"/>
+      </geometry>
+      <material name="black_wheel_lf">
+        <color rgba="0.025 0.025 0.025 1.0"/>
+      </material>
+    </visual>
+
+    <collision>
+      <origin xyz="-0.010 0 0" rpy="0 1.5707963 0"/>
+      <geometry>
+        <cylinder radius="0.054" length="0.020"/>
+      </geometry>
+    </collision>
+
+  </link>
+
+  <joint name="left_front_wheel_joint" type="continuous">
+    <parent link="body_link"/>
+    <child link="left_front_wheel"/>
+    <origin xyz="-0.0675 0.0675 0.0235" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+  </joint>
+
+
+  <!-- ====================================== -->
+  <!-- LEFT REAR WHEEL                        -->
+  <!-- ====================================== -->
+
+  <link name="left_rear_wheel">
+
+    <visual>
+      <origin xyz="-0.010 0 0" rpy="0 1.5707963 0"/>
+      <geometry>
+        <cylinder radius="0.054" length="0.020"/>
+      </geometry>
+      <material name="black_wheel_lr">
+        <color rgba="0.025 0.025 0.025 1.0"/>
+      </material>
+    </visual>
+
+    <collision>
+      <origin xyz="-0.010 0 0" rpy="0 1.5707963 0"/>
+      <geometry>
+        <cylinder radius="0.054" length="0.020"/>
+      </geometry>
+    </collision>
+
+  </link>
+
+  <joint name="left_rear_wheel_joint" type="continuous">
+    <parent link="body_link"/>
+    <child link="left_rear_wheel"/>
+    <origin xyz="-0.0675 -0.0675 0.0235" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+  </joint>
+
+
+  <!-- ====================================== -->
+  <!-- RIGHT FRONT WHEEL                      -->
+  <!-- ====================================== -->
+
+  <link name="right_front_wheel">
+
+    <visual>
+      <origin xyz="0.010 0 0" rpy="0 1.5707963 0"/>
+      <geometry>
+        <cylinder radius="0.054" length="0.020"/>
+      </geometry>
+      <material name="black_wheel_rf">
+        <color rgba="0.025 0.025 0.025 1.0"/>
+      </material>
+    </visual>
+
+    <collision>
+      <origin xyz="0.010 0 0" rpy="0 1.5707963 0"/>
+      <geometry>
+        <cylinder radius="0.054" length="0.020"/>
+      </geometry>
+    </collision>
+
+  </link>
+
+  <joint name="right_front_wheel_joint" type="continuous">
+    <parent link="body_link"/>
+    <child link="right_front_wheel"/>
+    <origin xyz="0.0675 0.0675 0.0235" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+  </joint>
+
+
+  <!-- ====================================== -->
+  <!-- RIGHT REAR WHEEL                       -->
+  <!-- ====================================== -->
+
+  <link name="right_rear_wheel">
+
+    <visual>
+      <origin xyz="0.010 0 0" rpy="0 1.5707963 0"/>
+      <geometry>
+        <cylinder radius="0.054" length="0.020"/>
+      </geometry>
+      <material name="black_wheel_rr">
+        <color rgba="0.025 0.025 0.025 1.0"/>
+      </material>
+    </visual>
+
+    <collision>
+      <origin xyz="0.010 0 0" rpy="0 1.5707963 0"/>
+      <geometry>
+        <cylinder radius="0.054" length="0.020"/>
+      </geometry>
+    </collision>
+
+  </link>
+
+  <joint name="right_rear_wheel_joint" type="continuous">
+    <parent link="body_link"/>
+    <child link="right_rear_wheel"/>
+    <origin xyz="0.0675 -0.0675 0.0235" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+  </joint>
+
+
+  <!-- ====================================== -->
+  <!-- MANIPULATOR                            -->
+  <!-- ====================================== -->
+
+  <xacro:include
+      filename="$(find mobile_manipulator_description)/urdf/arm_model.xacro"/>
+
+</robot>
+
