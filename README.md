@@ -19,7 +19,7 @@ A wireless mobile manipulator: an ESP32-driven differential-drive base with a 3-
 
 ## Internal Connection
 <p align="left">
-  <img src="20261125_202455.jpg" lenght="400" width="600" alt="Wojtek robot"/>
+  <img src="20261125_202455.jpg" lenght="300" width="600" alt="Wojtek robot"/>
 </p>
 
 ## Status
