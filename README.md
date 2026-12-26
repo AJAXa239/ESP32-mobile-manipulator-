@@ -4,7 +4,7 @@ A wireless mobile manipulator: an ESP32-driven differential-drive base with a 3-
 
 | Mobile manipulator | Camera Feed 1 | performing pickand place |
 |:---:|:---:|:---:|
-| ![RViz demo]() | ![Camera demo]() | ![Car moving]() |
+| ![RViz demo]() | ![Camera demo](converted.gif) | ![Car moving]() |
 
 
 ## FreeCAD Design
